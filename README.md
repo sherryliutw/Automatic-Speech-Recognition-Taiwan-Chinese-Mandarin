@@ -23,10 +23,10 @@ This project is designed for Chinese Mandarin (Taiwanese style) speech recogniti
 
 The ASR pipeline includes:
 
-- **Speech-to-text transcription** using Mandarin models.
+- **Speech-to-text transcription** using LLM models.
 - **Text post-processing** with a focus on Taiwanese Mandarin:
   - Custom error correction for common misrecognitions.
-  - Fuzzy matching and correction of key terms using a Chinese soundex-like algorithm based on pinyin and tone information (see `text_processing.py`).
+  - Fuzzy matching and correction of key terms using a Chinese soundex-like algorithm based on "Bo po mo fo" (ㄅㄆㄇㄈ) and tone information (see `text_processing.py`).
   - Ensuring output matches Taiwanese terminology and writing style.
 
 ## Usage
@@ -37,5 +37,5 @@ python main_script.py <audio filename>
 
 ## Notes
 
-- Environment variables (such as API keys) should be set in `environment.env` (not tracked by git).
+- Environment variables (such as API keys) should be set in `environment.env`
 - Custom dictionaries should be in the `dictionary/` directory.
